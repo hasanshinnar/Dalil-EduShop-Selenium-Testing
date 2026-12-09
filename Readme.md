@@ -1,6 +1,30 @@
 # Dalil-EduShop-Selenium-Testing
 
-> > Readm.md to be written
+## Execution Summary
+
+- **Total Tests Run:** TBD
+- **Passed:** TBD
+- **Failed:** TBD
+- **Stability:** TBD
+- **Bugs Found:** TBD
+- **Report:** TBD
+
+---
+
+## How to Run (5 Steps)
+
+> > TBD
+---
+
+## Automated Scenarios
+
+> > TBD
+
+---
+
+## Project Structure
+
+> > TBD
 
 ---
 
